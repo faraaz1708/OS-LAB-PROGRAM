@@ -1,0 +1,19 @@
+mkdir -p OS_Practicals/practical3
+cd OS_Practicals/practical3
+pwd
+python3 --version
+gcc --version
+nano process_info.py
+python3 process_info.py
+nano fork_demo.py
+python3 fork_demo.py
+nano wait_demo.py
+python3 wait_demo.py
+nano exec_demo.py
+python3 exec_demo.py
+echo -e "Welcome to Operating Systems Lab\nLearning File System Calls\nPython Practical Session 3" > source.txt
+cat source.txt
+nano file_copy.py
+python3 file_copy.py
+cat destination.txt
+diff source.txt destination.txt
